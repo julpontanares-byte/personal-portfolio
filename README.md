@@ -21,6 +21,22 @@ Visit my portfolio:
 
 **[julpontanares-byte.github.io/personal-portfolio](https://julpontanares-byte.github.io/personal-portfolio/)**
 
+
+## Website Preview
+
+### Desktop View
+
+| Dark Mode | Light Mode |
+| :---: | :---: |
+| ![Desktop Dark Mode](public/images/preview/desktop-dark.png) | ![Desktop Light Mode](public/images/preview/desktop-light.png) |
+
+### Mobile View
+
+| Dark Mode | Light Mode |
+| :---: | :---: |
+| ![Mobile Dark Mode](public/images/preview/mobile-dark.png) | ![Mobile Light Mode](public/images/preview/mobile-light.png) |
+
+
 ## Features
 
 - Responsive layouts for desktop, tablet, and mobile devices
