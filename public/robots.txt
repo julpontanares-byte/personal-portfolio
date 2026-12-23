@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://julpontanares-byte.github.io/personal-portfolio/sitemap.xml
