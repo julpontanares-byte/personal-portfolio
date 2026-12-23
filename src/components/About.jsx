@@ -26,7 +26,7 @@ function About() {
 
           <div className="grid md:grid-cols-2 gap-12">
 
-            <div className="space-y-5 text-slate-400 leading-relaxed">
+            <div className="space-y-5 text-slate-400 leading-relaxed text-justify">
 
               <p>
                 I am a Computer Science student at Camarines Sur Polytechnic Colleges 

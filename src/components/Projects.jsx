@@ -1,5 +1,5 @@
 
-import { useState, useCallback} from 'react'
+import { useState, useCallback } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 import ImageModal from './ImageModal'
 
